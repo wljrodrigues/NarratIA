@@ -1,0 +1,5 @@
+{
+  "name": "Copy of NarratIA: AI Book Generator",
+  "description": "An AI-powered book generator that creates stories with text and images for each chapter. Users can specify the title, genre, and number of chapters, and then edit the generated content. All progress is saved locally.",
+  "requestFramePermissions": []
+}
